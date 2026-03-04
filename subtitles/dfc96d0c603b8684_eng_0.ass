@@ -1,0 +1,350 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.85,0:00:08.33,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:00:16.65,0:00:18.97,Default,,0,0,0,,You have had doubts\Nin the past.
+Dialogue: 0,0:00:19.05,0:00:20.57,Default,,0,0,0,,Made mistakes.
+Dialogue: 0,0:00:20.65,0:00:22.85,Default,,0,0,0,,But all that is behind you,\Nisn't it?
+Dialogue: 0,0:00:23.25,0:00:24.29,Default,,0,0,0,,Yes.
+Dialogue: 0,0:00:24.37,0:00:26.77,Default,,0,0,0,,You belong to me now,\Ndon't you?
+Dialogue: 0,0:00:28.17,0:00:29.41,Default,,0,0,0,,[Terra]\NI do.
+Dialogue: 0,0:00:31.77,0:00:35.73,Default,,0,0,0,,From this day forward,\Nwill you serve me and me only?
+Dialogue: 0,0:00:36.77,0:00:37.97,Default,,0,0,0,,Iwill.
+Dialogue: 0,0:00:38.05,0:00:40.45,Default,,0,0,0,,Will you obey\Nmy every command?
+Dialogue: 0,0:00:40.53,0:00:41.69,Default,,0,0,0,,Iwill.
+Dialogue: 0,0:00:41.77,0:00:44.93,Default,,0,0,0,,Will you fight\Nat my side forever?
+Dialogue: 0,0:00:51.01,0:00:52.57,Default,,0,0,0,,Iwill.
+Dialogue: 0,0:00:53.89,0:00:57.05,Default,,0,0,0,,And will you destroy\Nthe Teen Titans?
+Dialogue: 0,0:01:00.77,0:01:03.01,Default,,0,0,0,,I thought you'd never ask.
+Dialogue: 0,0:01:12.09,0:01:16.17,Default,,0,0,0,,IJ' When there's trouble\Nyou know who to call {\i1}N{\i0}
+Dialogue: 0,0:01:16.25,0:01:17.65,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:01:17.73,0:01:21.89,Default,,0,0,0,,IJ' From their tower\Nthey can see it all IJ'
+Dialogue: 0,0:01:21.97,0:01:23.37,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:01:23.45,0:01:26.13,Default,,0,0,0,,IJ' When there's evil\Non the attack N'
+Dialogue: 0,0:01:26.21,0:01:28.85,Default,,0,0,0,,IJ' You can rest\Nknowing they got your back {\i1}H'{\i0}
+Dialogue: 0,0:01:28.93,0:01:33.13,Default,,0,0,0,,{\i1}N{\i0} 'Cause when the world\Nneeds heroes on patrol IJ'
+Dialogue: 0,0:01:33.21,0:01:35.45,Default,,0,0,0,,{\i1}N{\i0} Teen Titans go IJ'
+Dialogue: 0,0:01:37.13,0:01:41.25,Default,,0,0,0,,H' With their superpowers\Nthey unite {\i1}N{\i0}
+Dialogue: 0,0:01:41.33,0:01:42.69,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:01:42.77,0:01:46.77,Default,,0,0,0,,H' Never met a villain\Nthat they liked N'
+Dialogue: 0,0:01:46.85,0:01:48.29,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:01:48.37,0:01:51.13,Default,,0,0,0,,IJ' They've got the bad guys\Non the run {\i1}H'{\i0}
+Dialogue: 0,0:01:51.21,0:01:53.89,Default,,0,0,0,,IJ' They never stop\Ntill the job gets done {\i1}N{\i0}
+Dialogue: 0,0:01:53.97,0:01:58.17,Default,,0,0,0,,IJ' 'Cause when the world\Nis losing all control IJ'
+Dialogue: 0,0:01:58.25,0:02:00.45,Default,,0,0,0,,{\i1}N{\i0} Teen Titans go IJ'
+Dialogue: 0,0:02:02.13,0:02:04.09,Default,,0,0,0,,IJ' One two three four go {\i1}H'{\i0}
+Dialogue: 0,0:02:04.17,0:02:05.41,Default,,0,0,0,,IJ' Teen Titans NH'
+Dialogue: 0,0:02:07.61,0:02:09.25,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:02:14.53,0:02:15.81,Default,,0,0,0,,Okay, okay, I got one.
+Dialogue: 0,0:02:15.89,0:02:17.77,Default,,0,0,0,,Why are ducks so funny?
+Dialogue: 0,0:02:17.85,0:02:19.49,Default,,0,0,0,,Because they're\Nalways quacking jokes.
+Dialogue: 0,0:02:19.57,0:02:21.49,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:02:21.57,0:02:23.73,Default,,0,0,0,,Pull over.\NI think I'm gonna be sick.
+Dialogue: 0,0:02:24.49,0:02:27.01,Default,,0,0,0,,Oh, I see,\Nit is humorous because ducks
+Dialogue: 0,0:02:27.09,0:02:30.93,Default,,0,0,0,,lack the large brain necessary\Nfor the telling ofjokes.
+Dialogue: 0,0:02:31.01,0:02:33.69,Default,,0,0,0,,[Robin] Actually, Starfire,\Nitjust wasn't humorous.
+Dialogue: 0,0:02:33.77,0:02:35.25,Default,,0,0,0,,Huh?
+Dialogue: 0,0:02:35.33,0:02:37.77,Default,,0,0,0,,Because Beast Boy lacks\Nthe large brain necessary
+Dialogue: 0,0:02:37.85,0:02:39.29,Default,,0,0,0,,for telling jokes.
+Dialogue: 0,0:02:39.37,0:02:41.85,Default,,0,0,0,,Come on, Raven.\NYou know I'm hilarious.
+Dialogue: 0,0:02:41.93,0:02:45.45,Default,,0,0,0,,And I'm not gonna give up\Nuntil I get you to smile.
+Dialogue: 0,0:02:45.53,0:02:48.37,Default,,0,0,0,,Okay, why did the aardvark\Ncross the road?
+Dialogue: 0,0:02:48.65,0:02:51.41,Default,,0,0,0,,[Raven] To beat up the idiot\Ntelling jokes about him?
+Dialogue: 0,0:02:51.85,0:02:53.77,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:02:53.85,0:02:55.25,Default,,0,0,0,,The idiot telling...
+Dialogue: 0,0:02:55.33,0:02:56.65,Default,,0,0,0,,Now that's funny.
+Dialogue: 0,0:02:56.73,0:02:59.25,Default,,0,0,0,,Please. An aardvark\Nis some form of duck?
+Dialogue: 0,0:02:59.65,0:03:00.89,Default,,0,0,0,,[Beast Boy groans]
+Dialogue: 0,0:03:06.53,0:03:09.25,Default,,0,0,0,,[brakes screeching]
+Dialogue: 0,0:03:17.13,0:03:18.77,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:03:20.97,0:03:22.89,Default,,0,0,0,,[clanking]
+Dialogue: 0,0:03:25.33,0:03:26.61,Default,,0,0,0,,Terra?
+Dialogue: 0,0:03:29.57,0:03:31.33,Default,,0,0,0,,Hey, guys. Miss me?
+Dialogue: 0,0:03:31.41,0:03:32.93,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:03:41.93,0:03:43.17,Default,,0,0,0,,Huh?
+Dialogue: 0,0:03:44.57,0:03:45.85,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:03:48.09,0:03:49.21,Default,,0,0,0,,Titans, go!
+Dialogue: 0,0:03:57.65,0:03:58.65,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:04:00.33,0:04:01.29,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:04:01.37,0:04:02.21,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:04:02.29,0:04:03.49,Default,,0,0,0,,[cawS]
+Dialogue: 0,0:04:03.57,0:04:05.41,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:04:07.01,0:04:09.05,Default,,0,0,0,,Terra, stop!\NWe're your friends.
+Dialogue: 0,0:04:09.13,0:04:11.65,Default,,0,0,0,,I don't have any friends.\NRemember?
+Dialogue: 0,0:04:11.73,0:04:13.33,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:04:14.37,0:04:15.49,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:04:26.25,0:04:28.17,Default,,0,0,0,,Don't make me hurt you.
+Dialogue: 0,0:04:28.25,0:04:29.93,Default,,0,0,0,,Don't make me laugh.
+Dialogue: 0,0:04:30.73,0:04:32.69,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:04:33.21,0:04:34.49,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:04:35.65,0:04:36.97,Default,,0,0,0,,[bOth grunt]
+Dialogue: 0,0:04:37.05,0:04:39.37,Default,,0,0,0,,[all grunting]
+Dialogue: 0,0:04:44.25,0:04:45.37,Default,,0,0,0,,[beeps]
+Dialogue: 0,0:04:45.45,0:04:46.41,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:04:46.49,0:04:47.85,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:04:48.33,0:04:49.65,Default,,0,0,0,,Cyborg. now!
+Dialogue: 0,0:04:50.89,0:04:52.09,Default,,0,0,0,,Sorry, kid.
+Dialogue: 0,0:04:53.01,0:04:54.61,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:04:54.69,0:04:55.85,Default,,0,0,0,,Then I said, "Chill out.
+Dialogue: 0,0:04:55.93,0:04:57.77,Default,,0,0,0,,It's not like the sky\Nis fal|ing."
+Dialogue: 0,0:04:57.85,0:04:59.01,Default,,0,0,0,,[screams]
+Dialogue: 0,0:05:04.21,0:05:06.53,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:05:09.89,0:05:12.37,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:05:12.45,0:05:13.61,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:05:13.69,0:05:16.13,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:05:22.49,0:05:23.81,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:05:24.93,0:05:27.17,Default,,0,0,0,,[both grunting]
+Dialogue: 0,0:05:29.53,0:05:30.61,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:05:31.21,0:05:32.29,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:05:32.37,0:05:33.33,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:05:38.93,0:05:40.25,Default,,0,0,0,,Terra.
+Dialogue: 0,0:05:41.01,0:05:43.29,Default,,0,0,0,,You always were\Neasy to fool.
+Dialogue: 0,0:05:43.37,0:05:44.65,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:06:00.13,0:06:02.25,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:06:10.05,0:06:11.89,Default,,0,0,0,,That's a new trick.
+Dialogue: 0,0:06:13.45,0:06:14.93,Default,,0,0,0,,Whoa. How did I--
+Dialogue: 0,0:06:15.01,0:06:17.33,Default,,0,0,0,,{\i1}[Slade]\NYou didn't. I did.{\i0}
+Dialogue: 0,0:06:19.25,0:06:23.13,Default,,0,0,0,,Your new suit is more than\Na fashion statement, my dear.
+Dialogue: 0,0:06:23.21,0:06:25.49,Default,,0,0,0,,It is a sophisticated\Nneural interface
+Dialogue: 0,0:06:25.57,0:06:29.05,Default,,0,0,0,,that gives me direct access\Nto your nervous system.
+Dialogue: 0,0:06:29.13,0:06:31.37,Default,,0,0,0,,Your power is my power.
+Dialogue: 0,0:06:31.45,0:06:34.09,Default,,0,0,0,,My strength\Nis your strength.
+Dialogue: 0,0:06:34.17,0:06:35.89,Default,,0,0,0,,We are connected, Terra,
+Dialogue: 0,0:06:35.97,0:06:38.77,Default,,0,0,0,,united as master\Nand apprentice.
+Dialogue: 0,0:06:38.85,0:06:41.57,Default,,0,0,0,,We fight as one!
+Dialogue: 0,0:06:41.65,0:06:43.45,Default,,0,0,0,,[both grunting]
+Dialogue: 0,0:06:47.57,0:06:49.77,Default,,0,0,0,,[all gasp]
+Dialogue: 0,0:06:53.89,0:06:56.01,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:07:01.13,0:07:03.33,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:07:09.93,0:07:11.05,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:07:12.81,0:07:14.57,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:07:16.13,0:07:18.25,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:07:18.33,0:07:19.53,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:07:23.29,0:07:25.61,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:07:32.41,0:07:34.53,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:07:40.13,0:07:41.89,Default,,0,0,0,,Titans, fall back!
+Dialogue: 0,0:07:43.81,0:07:45.13,Default,,0,0,0,,[coughs]
+Dialogue: 0,0:07:45.21,0:07:46.93,Default,,0,0,0,,Can't see.
+Dialogue: 0,0:07:50.45,0:07:52.69,Default,,0,0,0,,You heard me.\NFall back.
+Dialogue: 0,0:08:12.29,0:08:14.77,Default,,0,0,0,,[clinking]
+Dialogue: 0,0:08:19.01,0:08:22.33,Default,,0,0,0,,[sighs] I shou|d've blasted her\Nwhen I had the chance.
+Dialogue: 0,0:08:22.41,0:08:24.89,Default,,0,0,0,,I should've hit her\Nwith everything I've got.
+Dialogue: 0,0:08:25.37,0:08:28.53,Default,,0,0,0,,Why did I permit her\Nto fool me again?
+Dialogue: 0,0:08:28.61,0:08:31.41,Default,,0,0,0,,Why couldn't we take her down\Njust like any other criminal?
+Dialogue: 0,0:08:31.49,0:08:34.73,Default,,0,0,0,,Because she's not\Njust another criminal.
+Dialogue: 0,0:08:34.81,0:08:37.25,Default,,0,0,0,,She's Terra.\NShe was a Titan.
+Dialogue: 0,0:08:37.33,0:08:38.61,Default,,0,0,0,,{\i1}She was...{\i0}
+Dialogue: 0,0:08:38.69,0:08:40.17,Default,,0,0,0,,{\i1}our friend.{\i0}
+Dialogue: 0,0:08:40.65,0:08:42.21,Default,,0,0,0,,Terra was never\Nour friend.
+Dialogue: 0,0:08:42.29,0:08:44.05,Default,,0,0,0,,She was a liar and a spy
+Dialogue: 0,0:08:44.13,0:08:46.53,Default,,0,0,0,,trained by Slade\Nand sent to destroy us.
+Dialogue: 0,0:08:46.61,0:08:50.61,Default,,0,0,0,,She's evil. Always has been,\Nalways will be.
+Dialogue: 0,0:08:50.69,0:08:53.01,Default,,0,0,0,,You don't know what you're\Ntalking about, okay, Raven?
+Dialogue: 0,0:08:53.09,0:08:55.09,Default,,0,0,0,,She's made some serious\Nmistakes, but she's not--
+Dialogue: 0,0:08:55.17,0:08:56.73,Default,,0,0,0,,Hey, man,\Nthe girl wrecked my car.
+Dialogue: 0,0:08:57.05,0:08:58.41,Default,,0,0,0,,Seems pretty evil to me.
+Dialogue: 0,0:08:58.81,0:09:00.05,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:09:00.13,0:09:01.21,Default,,0,0,0,,This isn't a joke.
+Dialogue: 0,0:09:01.29,0:09:03.17,Default,,0,0,0,,I knew her\Nbetter than anyone.
+Dialogue: 0,0:09:03.25,0:09:05.33,Default,,0,0,0,,I know all the terrible things\Nshe's done,
+Dialogue: 0,0:09:05.41,0:09:07.57,Default,,0,0,0,,and I know exactly\Nhow messed up she is.
+Dialogue: 0,0:09:07.65,0:09:09.05,Default,,0,0,0,,But she's not evil.
+Dialogue: 0,0:09:09.13,0:09:10.53,Default,,0,0,0,,We can't just give up\Non her.
+Dialogue: 0,0:09:12.81,0:09:15.17,Default,,0,0,0,,Beast Boy,\Nshe's working for Slade.
+Dialogue: 0,0:09:15.25,0:09:18.25,Default,,0,0,0,,When you were working for Slade,\Ndid we give up on you?
+Dialogue: 0,0:09:20.33,0:09:23.05,Default,,0,0,0,,She gets one last chance.\NOne.
+Dialogue: 0,0:09:23.13,0:09:24.81,Default,,0,0,0,,We have to break\NSlade's grip on her.
+Dialogue: 0,0:09:24.89,0:09:26.21,Default,,0,0,0,,We have to try\Nto get Terra back.
+Dialogue: 0,0:09:26.29,0:09:28.01,Default,,0,0,0,,[alarm buzzing]
+Dialogue: 0,0:09:29.13,0:09:30.77,Default,,0,0,0,,Trouble!
+Dialogue: 0,0:09:32.21,0:09:34.53,Default,,0,0,0,,[rumbling]
+Dialogue: 0,0:09:36.81,0:09:38.25,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:09:42.37,0:09:44.69,Default,,0,0,0,,[rock music]
+Dialogue: 0,0:09:50.97,0:09:53.05,Default,,0,0,0,,[screeches]
+Dialogue: 0,0:09:54.01,0:09:56.05,Default,,0,0,0,,[growling]
+Dialogue: 0,0:09:56.13,0:09:57.69,Default,,0,0,0,,[snarling]
+Dialogue: 0,0:09:59.33,0:10:01.41,Default,,0,0,0,,{\i1}[Slade] Well done,\Nmy dear apprentice.{\i0}
+Dialogue: 0,0:10:03.21,0:10:05.49,Default,,0,0,0,,The neural remotes\Nare online.
+Dialogue: 0,0:10:05.57,0:10:09.13,Default,,0,0,0,,Overload, Cinderblock,\Nand Plasmus are in my command.
+Dialogue: 0,0:10:12.69,0:10:15.09,Default,,0,0,0,,{\i1}And everything\Nis under control.{\i0}
+Dialogue: 0,0:10:21.77,0:10:23.29,Default,,0,0,0,,{\i1}[Robin] We've got\Nthree escaped criminals{\i0}
+Dialogue: 0,0:10:23.37,0:10:24.77,Default,,0,0,0,,{\i1}attacking three separate\Ntargets.{\i0}
+Dialogue: 0,0:10:24.85,0:10:26.01,Default,,0,0,0,,{\i1}Whatever Slade 's doing,{\i0}
+Dialogue: 0,0:10:26.09,0:10:28.25,Default,,0,0,0,,{\i1}we have to split up\Nand stop it.{\i0}
+Dialogue: 0,0:10:28.33,0:10:30.65,Default,,0,0,0,,{\i1}[Starfire] Robin and!\Nshall defeat Cinderblock.{\i0}
+Dialogue: 0,0:10:30.73,0:10:32.61,Default,,0,0,0,,{\i1}[Raven]\NI can deal with Overload.{\i0}
+Dialogue: 0,0:10:32.69,0:10:34.21,Default,,0,0,0,,{\i1}[Cyborg] And Beast Boy\Nand I will take Plasmus.{\i0}
+Dialogue: 0,0:10:34.29,0:10:36.09,Default,,0,0,0,,[Beast Boy]\N{\i1}What{\i0} about Terra?
+Dialogue: 0,0:10:36.17,0:10:38.81,Default,,0,0,0,,{\i1}[Robin] We'll have to worry\Nabout her when this is over.{\i0}
+Dialogue: 0,0:10:45.05,0:10:47.37,Default,,0,0,0,,[electricity crackling]
+Dialogue: 0,0:11:02.17,0:11:03.57,Default,,0,0,0,,Fire!
+Dialogue: 0,0:11:09.13,0:11:10.37,Default,,0,0,0,,[bOth grunt]
+Dialogue: 0,0:11:11.93,0:11:13.53,Default,,0,0,0,,Come on, run!
+Dialogue: 0,0:11:21.37,0:11:23.13,Default,,0,0,0,,So, Overload,
+Dialogue: 0,0:11:23.21,0:11:25.65,Default,,0,0,0,,think you can handle\Na total blackout?
+Dialogue: 0,0:11:27.01,0:11:29.33,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:11:37.21,0:11:38.57,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:11:38.65,0:11:41.05,Default,,0,0,0,,Azarath Metrion Zinthos.
+Dialogue: 0,0:12:01.81,0:12:03.81,Default,,0,0,0,,[screeching]
+Dialogue: 0,0:12:12.09,0:12:14.41,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:12:16.09,0:12:18.01,Default,,0,0,0,,Great. Now he spits acid.
+Dialogue: 0,0:12:18.09,0:12:20.25,Default,,0,0,0,,Let's just get this over with.
+Dialogue: 0,0:12:24.57,0:12:26.05,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:12:28.37,0:12:29.85,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:12:30.65,0:12:32.97,Default,,0,0,0,,[snarling]
+Dialogue: 0,0:12:42.57,0:12:44.29,Default,,0,0,0,,[screeching]
+Dialogue: 0,0:12:44.97,0:12:47.29,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:12:50.73,0:12:52.13,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:12:55.01,0:12:56.97,Default,,0,0,0,,[roars]
+Dialogue: 0,0:12:59.89,0:13:01.29,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:13:04.01,0:13:05.69,Default,,0,0,0,,Huh?
+Dialogue: 0,0:13:06.21,0:13:08.53,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:13:17.41,0:13:19.25,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:13:19.33,0:13:21.45,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:13:24.85,0:13:28.01,Default,,0,0,0,,He is unquestionably persistent.
+Dialogue: 0,0:13:28.09,0:13:31.05,Default,,0,0,0,,But why? There's nothing\Nto capture, nothing to steal.
+Dialogue: 0,0:13:31.13,0:13:32.57,Default,,0,0,0,,Why did Slade send him here?
+Dialogue: 0,0:13:32.65,0:13:35.21,Default,,0,0,0,,[screams]
+Dialogue: 0,0:13:43.53,0:13:45.85,Default,,0,0,0,,[electricity crackling]
+Dialogue: 0,0:13:55.65,0:13:58.29,Default,,0,0,0,,What is your mission?\NWhy are you...
+Dialogue: 0,0:13:58.37,0:13:59.65,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:14:00.33,0:14:01.77,Default,,0,0,0,,[Terra]\NHello?
+Dialogue: 0,0:14:02.41,0:14:05.01,Default,,0,0,0,,Does the word decoy\Nmean anything to you?
+Dialogue: 0,0:14:05.09,0:14:08.21,Default,,0,0,0,,We had to find some way to coax\Nyou cowards out of hiding.
+Dialogue: 0,0:14:08.29,0:14:10.29,Default,,0,0,0,,-Terra.\N-Raven.
+Dialogue: 0,0:14:10.37,0:14:12.21,Default,,0,0,0,,-Traitor.\N-Witch.
+Dialogue: 0,0:14:15.33,0:14:17.65,Default,,0,0,0,,[both grunting]
+Dialogue: 0,0:14:22.33,0:14:23.85,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:14:24.45,0:14:25.61,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:14:29.57,0:14:30.65,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:14:32.21,0:14:33.53,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:14:35.21,0:14:36.57,Default,,0,0,0,,Huh?
+Dialogue: 0,0:14:36.65,0:14:38.61,Default,,0,0,0,,Whoa!\N[grunts]
+Dialogue: 0,0:14:39.17,0:14:40.37,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:14:47.73,0:14:49.05,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:14:53.93,0:14:55.45,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:15:04.77,0:15:06.05,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:15:07.41,0:15:08.61,Default,,0,0,0,,You know, Raven,
+Dialogue: 0,0:15:08.69,0:15:09.97,Default,,0,0,0,,I never liked you.
+Dialogue: 0,0:15:10.05,0:15:11.97,Default,,0,0,0,,I never even wanted\Nto know you.
+Dialogue: 0,0:15:12.05,0:15:13.25,Default,,0,0,0,,You may have fooled\Nthe others,
+Dialogue: 0,0:15:13.33,0:15:15.97,Default,,0,0,0,,but I always knew\Nyou were a liar.
+Dialogue: 0,0:15:16.05,0:15:17.37,Default,,0,0,0,,Oh, really?
+Dialogue: 0,0:15:17.45,0:15:19.33,Default,,0,0,0,,Is that why you let me live\Nin your house
+Dialogue: 0,0:15:19.41,0:15:21.57,Default,,0,0,0,,and steal all your secrets and--
+Dialogue: 0,0:15:21.65,0:15:22.77,Default,,0,0,0,,Shut up!
+Dialogue: 0,0:15:26.45,0:15:27.77,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:15:27.85,0:15:30.13,Default,,0,0,0,,{\i1}[Slade] Good, Terra.\NYou know her weakness.{\i0}
+Dialogue: 0,0:15:30.21,0:15:31.73,Default,,0,0,0,,{\i1}Exploit it.{\i0}
+Dialogue: 0,0:15:32.89,0:15:34.85,Default,,0,0,0,,You're not getting mad,\Nare you, Ray?
+Dialogue: 0,0:15:34.93,0:15:36.41,Default,,0,0,0,,Oh, better be careful.
+Dialogue: 0,0:15:36.49,0:15:39.21,Default,,0,0,0,,Beast Boy told me all about\Nyour temper tantrums.
+Dialogue: 0,0:15:39.29,0:15:40.53,Default,,0,0,0,,Anger is pointless.
+Dialogue: 0,0:15:40.61,0:15:42.57,Default,,0,0,0,,My emotions\Nare under control.
+Dialogue: 0,0:15:42.65,0:15:45.65,Default,,0,0,0,,Nyah,nyah,nyah,\N"Anger is pointless."
+Dialogue: 0,0:15:45.73,0:15:47.57,Default,,0,0,0,,And you're calling me\Na liar?
+Dialogue: 0,0:15:47.65,0:15:49.21,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:15:51.09,0:15:54.21,Default,,0,0,0,,Come on, Raven.\NWhat stings the most?
+Dialogue: 0,0:15:54.29,0:15:55.33,Default,,0,0,0,,That I tricked you?
+Dialogue: 0,0:15:55.41,0:15:57.41,Default,,0,0,0,,That I nearly wiped out\Nyour team?
+Dialogue: 0,0:15:57.49,0:15:59.97,Default,,0,0,0,,That everyone liked me\Nbetter than you?
+Dialogue: 0,0:16:00.05,0:16:01.17,Default,,0,0,0,,Stop it.
+Dialogue: 0,0:16:01.25,0:16:03.05,Default,,0,0,0,,Or is it\Nthat deep down inside,
+Dialogue: 0,0:16:03.13,0:16:06.77,Default,,0,0,0,,you really believed\Nthat I was your friend?
+Dialogue: 0,0:16:06.85,0:16:08.49,Default,,0,0,0,,[screams]
+Dialogue: 0,0:16:08.57,0:16:11.17,Default,,0,0,0,,I trusted you!\NWe trusted you!
+Dialogue: 0,0:16:11.25,0:16:14.73,Default,,0,0,0,,'We gave you everything,\Nand you treated us like dirt!'
+Dialogue: 0,0:16:16.77,0:16:19.09,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:16:21.85,0:16:22.93,Default,,0,0,0,,[Slade]\NFinish her.
+Dialogue: 0,0:16:23.01,0:16:25.09,Default,,0,0,0,,[Raven grunting]
+Dialogue: 0,0:16:29.85,0:16:32.25,Default,,0,0,0,,Who's in control now?
+Dialogue: 0,0:16:33.77,0:16:36.21,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:16:43.45,0:16:45.21,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:16:48.93,0:16:50.57,Default,,0,0,0,,Victory at last.
+Dialogue: 0,0:16:50.65,0:16:52.85,Default,,0,0,0,,Now we can concentrate\Non saving Terr--
+Dialogue: 0,0:16:52.93,0:16:54.05,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:16:55.33,0:16:56.65,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:16:57.37,0:16:59.81,Default,,0,0,0,,[Robin]\NStarfire!
+Dialogue: 0,0:16:59.89,0:17:02.09,Default,,0,0,0,,[Terra laughs]
+Dialogue: 0,0:17:03.25,0:17:05.81,Default,,0,0,0,,[panting]
+Dialogue: 0,0:17:19.13,0:17:21.25,Default,,0,0,0,,[screams]
+Dialogue: 0,0:17:24.09,0:17:25.25,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:17:25.97,0:17:28.61,Default,,0,0,0,,Hope you're not expecting\Na goodbye kiss.
+Dialogue: 0,0:17:28.69,0:17:30.77,Default,,0,0,0,,Terra, you can't.
+Dialogue: 0,0:17:30.85,0:17:32.33,Default,,0,0,0,,Watch me.
+Dialogue: 0,0:17:32.41,0:17:33.89,Default,,0,0,0,,Terra!
+Dialogue: 0,0:17:37.65,0:17:38.65,Default,,0,0,0,,Terra, you can't.
+Dialogue: 0,0:17:38.73,0:17:40.21,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:17:40.29,0:17:42.17,Default,,0,0,0,,Excellent work, Terra.
+Dialogue: 0,0:17:42.25,0:17:44.45,Default,,0,0,0,,I couldn't have done it\Nwithout you.
+Dialogue: 0,0:17:44.53,0:17:48.29,Default,,0,0,0,,But our conquest\Nis not yet complete.
+Dialogue: 0,0:17:51.29,0:17:52.41,Default,,0,0,0,,I know.
+Dialogue: 0,0:17:52.49,0:17:54.41,Default,,0,0,0,,Four Titans down, one to...
+Dialogue: 0,0:17:54.49,0:17:56.25,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:17:57.85,0:17:59.49,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:18:00.41,0:18:01.73,Default,,0,0,0,,[both grunting]
+Dialogue: 0,0:18:01.81,0:18:03.97,Default,,0,0,0,,Do not move.
+Dialogue: 0,0:18:04.05,0:18:05.57,Default,,0,0,0,,What's the matter, Robin?
+Dialogue: 0,0:18:05.65,0:18:08.69,Default,,0,0,0,,Feeling lonely since\NI exterminated all your friends?
+Dialogue: 0,0:18:08.77,0:18:10.21,Default,,0,0,0,,They were your friends, too.
+Dialogue: 0,0:18:10.29,0:18:12.13,Default,,0,0,0,,I don't need any friends.
+Dialogue: 0,0:18:12.21,0:18:14.73,Default,,0,0,0,,What did we ever do\Nto make you hate us so much?
+Dialogue: 0,0:18:14.81,0:18:16.09,Default,,0,0,0,,You were born.
+Dialogue: 0,0:18:17.09,0:18:18.53,Default,,0,0,0,,[both scream]
+Dialogue: 0,0:18:23.25,0:18:25.93,Default,,0,0,0,,I promised Beast Boy\NI'd give you one last chance,
+Dialogue: 0,0:18:26.01,0:18:27.37,Default,,0,0,0,,and this is it.
+Dialogue: 0,0:18:27.45,0:18:28.97,Default,,0,0,0,,[screams]
+Dialogue: 0,0:18:30.49,0:18:32.81,Default,,0,0,0,,[both grunting]
+Dialogue: 0,0:18:41.21,0:18:43.53,Default,,0,0,0,,[both grunting]
+Dialogue: 0,0:18:46.13,0:18:47.41,Default,,0,0,0,,Look at yourself, Terra.
+Dialogue: 0,0:18:47.49,0:18:49.53,Default,,0,0,0,,Is this really\Nwhat you want to be?
+Dialogue: 0,0:18:51.37,0:18:54.17,Default,,0,0,0,,I'm just never gonna be\Ngood enough for you, am I?
+Dialogue: 0,0:19:01.93,0:19:03.73,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:19:04.21,0:19:05.53,Default,,0,0,0,,[screams]
+Dialogue: 0,0:19:08.41,0:19:10.69,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:19:10.77,0:19:12.53,Default,,0,0,0,,You don't belong with Slade.
+Dialogue: 0,0:19:12.61,0:19:14.81,Default,,0,0,0,,You don't know\Nanything about me.
+Dialogue: 0,0:19:14.89,0:19:15.85,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:19:16.65,0:19:18.85,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:19:21.65,0:19:22.73,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:19:26.29,0:19:28.29,Default,,0,0,0,,It doesn't have to be\Nthis way, Terra.
+Dialogue: 0,0:19:28.37,0:19:30.29,Default,,0,0,0,,I was Slade's apprentice once.
+Dialogue: 0,0:19:30.37,0:19:32.29,Default,,0,0,0,,I got out. So can you.
+Dialogue: 0,0:19:32.37,0:19:34.33,Default,,0,0,0,,I don't need you\Nto save me.
+Dialogue: 0,0:19:34.41,0:19:36.05,Default,,0,0,0,,You can only save yourself.
+Dialogue: 0,0:19:36.13,0:19:38.21,Default,,0,0,0,,I don't need saving!
+Dialogue: 0,0:19:38.93,0:19:40.13,Default,,0,0,0,,[both grunting]
+Dialogue: 0,0:19:41.21,0:19:44.61,Default,,0,0,0,,I'm not some sad little girl\Nwho's waiting to be rescued.
+Dialogue: 0,0:19:47.13,0:19:50.53,Default,,0,0,0,,I wanted to be this way.\NI wanted to go with Slade.
+Dialogue: 0,0:19:50.61,0:19:53.69,Default,,0,0,0,,I wanted to annihilate you\Nand your pathetic friends.
+Dialogue: 0,0:19:54.77,0:19:56.17,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:19:57.25,0:19:59.49,Default,,0,0,0,,[panting]
+Dialogue: 0,0:20:00.05,0:20:01.89,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:20:01.97,0:20:04.25,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:20:04.33,0:20:07.93,Default,,0,0,0,,And now I never want\Nto see your face again.
+Dialogue: 0,0:20:13.89,0:20:15.65,Default,,0,0,0,,You see,\Nmy dear apprentice,
+Dialogue: 0,0:20:17.09,0:20:18.93,Default,,0,0,0,,now that you belong to me,
+Dialogue: 0,0:20:19.01,0:20:21.37,Default,,0,0,0,,the city belongs to us.
+Dialogue: 0,0:20:28.17,0:20:29.69,Default,,0,0,0,,[Cyborg]\N{\i1}No{\i0} more chances.
+Dialogue: 0,0:20:29.77,0:20:31.21,Default,,0,0,0,,[Starfire]\N{\i1}No{\i0} more trust.
+Dialogue: 0,0:20:31.29,0:20:33.09,Default,,0,0,0,,{\i1}[Raven]\NAnd no more mercy.{\i0}
+Dialogue: 0,0:20:33.17,0:20:35.37,Default,,0,0,0,,[Beast Boy]\NShe's just another criminal.
+Dialogue: 0,0:20:35.45,0:20:37.37,Default,,0,0,0,,[Robin]\NAnd we're going to stop her.
+Dialogue: 0,0:20:38.45,0:20:40.13,Default,,0,0,0,,No matter what it takes.
+Dialogue: 0,0:20:42.01,0:20:44.25,Default,,0,0,0,,[theme song]
+Dialogue: 0,0:20:53.17,0:20:55.81,Default,,0,0,0,,IJ' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:20:55.89,0:20:58.57,Default,,0,0,0,,IJ' Teen Titans let's go N'
+Dialogue: 0,0:20:58.65,0:21:01.41,Default,,0,0,0,,IJ' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:21:01.49,0:21:04.17,Default,,0,0,0,,IJ' Teen Titans let's go N'
+Dialogue: 0,0:21:04.25,0:21:07.05,Default,,0,0,0,,IJ' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:21:07.13,0:21:10.09,Default,,0,0,0,,{\i1}N{\i0} Teen Titans let's go NH'
